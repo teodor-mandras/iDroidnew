@@ -12,21 +12,26 @@ add_compile_options(-Wall -Wextra -Wno-unused-parameter -fno-exceptions -fno-rtt
 
 add_executable(ikernel
   kernel/main.cpp
+  kernel/acm.cpp
   kernel/log.cpp
   kernel/darwin.cpp
   kernel/vm.cpp
   kernel/loader.cpp
   kernel/commpage.cpp
   kernel/path.cpp
+  kernel/identity.cpp
   kernel/signals.cpp
   kernel/isa_compat.cpp
   kernel/entry.S
   kernel/trap.cpp
   kernel/bsd.cpp
+  kernel/bsd_lock.cpp
+  kernel/bsd_fd.cpp
   kernel/bsd_sysctl.cpp
   kernel/bsd_proc.cpp
   kernel/bsd_fs.cpp
   kernel/bsd_net.cpp
+  kernel/bsd_if.cpp
   kernel/bsd_misc.cpp
   kernel/codesign.cpp
   kernel/mach.cpp
@@ -39,6 +44,8 @@ add_executable(ikernel
   kernel/memobj.cpp
   kernel/iokit.cpp
   kernel/battery.cpp
+  kernel/torch.cpp
+  kernel/wifi.cpp
   kernel/hostlink.cpp
   kernel/threads.cpp
   kernel/kevent.cpp
